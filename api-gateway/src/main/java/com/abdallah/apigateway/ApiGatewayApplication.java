@@ -26,7 +26,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  *     <li>/loans/** → loan-service</li>
  * </ul>
  *
- * @author Abdullah Ghunaim
+ * @author Abdllah Goneim
  * @version 1.0
  */
 @SpringBootApplication
